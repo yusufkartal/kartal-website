@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yusuf Kartal ile iletişime geç">
+  <title>İletişim | Yusuf Kartal</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦅</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header>
+    <nav>
+      <a class="logo" href="index.html">Yusuf<span>Kartal</span></a>
+      <button class="menu-btn" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="about.html">Hakkımda</a></li>
+        <li><a href="projects.html">Projelerim</a></li>
+        <li><a href="social.html">Sosyal Medya</a></li>
+        <li><a href="contact.html" aria-current="page">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">İletişim</h1>
+    <p class="lead">
+      Bana ulaşmak için formu doldurabilir ya da
+      <a href="https://www.linkedin.com/in/yusuf-kartal-2271903a3/" target="_blank" rel="noopener">LinkedIn</a>
+      üzerinden mesaj atabilirsin.
+    </p>
+
+    <div class="split">
+    <form id="contact-form" class="card reveal">
+      <label>Ad Soyad
+        <input type="text" name="name" autocomplete="name" required>
+      </label>
+      <label>E-posta
+        <input type="email" name="email" autocomplete="email" required>
+      </label>
+      <label>Mesaj
+        <textarea name="message" rows="5" required></textarea>
+      </label>
+      <button class="btn" type="submit">Gönder</button>
+    </form>
+    <figure class="photo reveal">
+      <img src="images/laptop.jpg" alt="Karanlıkta ekranı parlayan yarı açık bir dizüstü bilgisayar" width="1000" height="708" loading="lazy">
+    </figure>
+    </div>
+
+    <div class="actions" style="margin-top: 40px;">
+      <a class="btn ghost" href="social.html">Sosyal Medya</a>
+      <a class="btn ghost" href="index.html">Ana Sayfa</a>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">✔ Mesajınız başarıyla iletildi.</div>
+
+  <footer>© 2026 Yusuf Kartal. Tüm hakları saklıdır.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
