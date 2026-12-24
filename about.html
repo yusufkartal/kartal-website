@@ -1,70 +1,143 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Yusuf Kartal hakkında">
-  <title>Hakkımda | Yusuf Kartal</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦅</text></svg>">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <canvas id="sky" aria-hidden="true"></canvas>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Yusuf Kartal hakkında" />
+    <title>Hakkımda | Yusuf Kartal</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦅</text></svg>"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <canvas id="sky" aria-hidden="true"></canvas>
 
-  <header>
-    <nav>
-      <a class="logo" href="index.html">Yusuf<span>Kartal</span></a>
-      <button class="menu-btn" aria-label="Menüyü aç" aria-expanded="false">☰</button>
-      <ul class="nav-links">
-        <li><a href="index.html">Ana Sayfa</a></li>
-        <li><a href="about.html" aria-current="page">Hakkımda</a></li>
-        <li><a href="projects.html">Projelerim</a></li>
-        <li><a href="social.html">Sosyal Medya</a></li>
-        <li><a href="contact.html">İletişim</a></li>
-      </ul>
-    </nav>
-  </header>
+    <header>
+      <nav>
+        <a class="logo" href="index.html">Yusuf<span>Kartal</span></a>
+        <button class="menu-btn" aria-label="Menüyü aç" aria-expanded="false">
+          ☰
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html" aria-current="page">Hakkımda</a></li>
+          <li><a href="projects.html">Projelerim</a></li>
+          <li><a href="social.html">Sosyal Medya</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
 
-  <main>
-    <h1 class="page-title">Hakkımda</h1>
-    <p class="lead">Kısaca ben kimim, neler yapıyorum ve nereye gitmek istiyorum.</p>
+    <main>
+      <h1 class="page-title">Hakkımda</h1>
+      <p class="lead">
+        Kısaca ben kimim, neler yapıyorum ve nereye gitmek istiyorum.
+      </p>
 
-    <section class="about reveal">
-      <div class="avatar" aria-hidden="true">YK</div>
-      <div>
-        <p>
-          Merhaba! Ben <strong>Yusuf Kartal</strong>. Bilgisayar mühendisliği öğrencisiyim.
-          Bilgisayarların nasıl çalıştığını ve bir fikrin koda nasıl dönüştüğünü öğrenmek beni çok heyecanlandırıyor.
-        </p>
-        <p>
-          Web teknolojileriyle uğraşmayı seviyorum. Bu siteyi de HTML, CSS ve JavaScript kullanarak
-          sıfırdan kendim hazırladım.
-        </p>
-        <p>
-          İleride yazılım geliştirme alanında kendimi geliştirmek, takım projelerinde yer almak
-          ve faydalı uygulamalar üretmek istiyorum.
-        </p>
-        <div class="actions">
-          <a class="btn" href="projects.html">Projelerim</a>
-          <a class="btn ghost" href="contact.html">İletişime Geç</a>
+      <section class="about reveal">
+        <div class="avatar" aria-hidden="true">YK</div>
+        <div>
+          <p>
+            Merhaba! Ben <strong>Yusuf Kartal</strong>. Bilgisayar mühendisliği
+            öğrencisiyim. Bilgisayarların nasıl çalıştığını ve bir fikrin koda
+            nasıl dönüştüğünü öğrenmek beni çok heyecanlandırıyor.
+          </p>
+          <p>
+            Web teknolojileriyle uğraşmayı seviyorum. Bu siteyi de HTML, CSS ve
+            JavaScript kullanarak sıfırdan kendim hazırladım.
+          </p>
+          <p>
+            İleride yazılım geliştirme alanında kendimi geliştirmek, takım
+            projelerinde yer almak ve faydalı uygulamalar üretmek istiyorum.
+          </p>
+          <div class="actions">
+            <a class="btn" href="projects.html">Projelerim</a>
+            <a class="btn ghost" href="contact.html">İletişime Geç</a>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section style="margin-top: 60px;">
-      <h2 class="section-title reveal">Kullandığım Araçlar</h2>
-      <div class="tools">
-        <div class="tool reveal"><span class="tool-icon">🧱</span><h3>HTML</h3><p>Sayfaların iskeleti</p></div>
-        <div class="tool reveal"><span class="tool-icon">🎨</span><h3>CSS</h3><p>Tasarım ve animasyonlar</p></div>
-        <div class="tool reveal"><span class="tool-icon">⚡</span><h3>JavaScript</h3><p>Etkileşim ve oyun</p></div>
-        <div class="tool reveal"><span class="tool-icon">🧑‍💻</span><h3>VS Code</h3><p>Kod editörü</p></div>
-        <div class="tool reveal"><span class="tool-icon">🌿</span><h3>Git &amp; GitHub</h3><p>Sürüm kontrolü</p></div>
-        <div class="tool reveal"><span class="tool-icon">▲</span><h3>Vercel</h3><p>Yayınlama</p></div>
-      </div>
-    </section>
-  </main>
+      <section class="section">
+        <h2 class="section-title reveal">Özgeçmiş</h2>
+        <div class="grid">
+          <article class="card reveal">
+            <h3>🎓 Eğitim</h3>
+            <p class="meta">Lisans · Devam ediyor</p>
+            <p>
+              Bilgisayar Mühendisliği öğrencisiyim. Derslerde programlama,
+              algoritmalar ve web tasarımı üzerine çalışıyorum.
+            </p>
+          </article>
+          <article class="card reveal">
+            <h3>🛠️ Projeler</h3>
+            <p class="meta">2026</p>
+            <p>
+              Kişisel web sitem, Sayı Tahmin Oyunu ve tarayıcıda oynanan 3D
+              savaş oyunu Blok Cephe.
+            </p>
+            <p><a href="projects.html">Projelerimi incele</a></p>
+          </article>
+          <article class="card reveal">
+            <h3>🎯 Hedef</h3>
+            <p class="meta">Kariyer</p>
+            <p>
+              Yazılım geliştirme alanında uzmanlaşmak ve gerçek kullanıcılara
+              ulaşan projelerde yer almak.
+            </p>
+          </article>
+        </div>
+      </section>
 
-  <footer>© 2026 Yusuf Kartal. Tüm hakları saklıdır.</footer>
-  <script src="script.js"></script>
-</body>
+      <section class="section">
+        <h2 class="section-title reveal">İlgi Alanlarım</h2>
+        <ul class="interests reveal">
+          <li>💻 Yazılım geliştirme</li>
+          <li>🌐 Web teknolojileri</li>
+          <li>🧩 Algoritmalar</li>
+          <li>🎮 Oyun geliştirme</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title reveal">Kullandığım Araçlar</h2>
+        <div class="tools">
+          <div class="tool reveal">
+            <span class="tool-icon">🧱</span>
+            <h3>HTML</h3>
+            <p>Sayfaların iskeleti</p>
+          </div>
+          <div class="tool reveal">
+            <span class="tool-icon">🎨</span>
+            <h3>CSS</h3>
+            <p>Tasarım ve animasyonlar</p>
+          </div>
+          <div class="tool reveal">
+            <span class="tool-icon">⚡</span>
+            <h3>JavaScript</h3>
+            <p>Etkileşim ve oyun</p>
+          </div>
+          <div class="tool reveal">
+            <span class="tool-icon">🧑‍💻</span>
+            <h3>VS Code</h3>
+            <p>Kod editörü</p>
+          </div>
+          <div class="tool reveal">
+            <span class="tool-icon">🌿</span>
+            <h3>Git &amp; GitHub</h3>
+            <p>Sürüm kontrolü</p>
+          </div>
+          <div class="tool reveal">
+            <span class="tool-icon">▲</span>
+            <h3>Vercel</h3>
+            <p>Yayınlama</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>© 2026 Yusuf Kartal. Tüm hakları saklıdır.</footer>
+    <script src="js/script.js"></script>
+  </body>
 </html>
